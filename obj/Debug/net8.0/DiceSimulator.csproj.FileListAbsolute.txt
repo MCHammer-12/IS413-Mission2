@@ -1,0 +1,14 @@
+/Users/michaelhammer/Desktop/IS Core/IS413-Mission2/bin/Debug/net8.0/DiceSimulator
+/Users/michaelhammer/Desktop/IS Core/IS413-Mission2/bin/Debug/net8.0/DiceSimulator.deps.json
+/Users/michaelhammer/Desktop/IS Core/IS413-Mission2/bin/Debug/net8.0/DiceSimulator.runtimeconfig.json
+/Users/michaelhammer/Desktop/IS Core/IS413-Mission2/bin/Debug/net8.0/DiceSimulator.dll
+/Users/michaelhammer/Desktop/IS Core/IS413-Mission2/bin/Debug/net8.0/DiceSimulator.pdb
+/Users/michaelhammer/Desktop/IS Core/IS413-Mission2/obj/Debug/net8.0/DiceSimulator.GeneratedMSBuildEditorConfig.editorconfig
+/Users/michaelhammer/Desktop/IS Core/IS413-Mission2/obj/Debug/net8.0/DiceSimulator.AssemblyInfoInputs.cache
+/Users/michaelhammer/Desktop/IS Core/IS413-Mission2/obj/Debug/net8.0/DiceSimulator.AssemblyInfo.cs
+/Users/michaelhammer/Desktop/IS Core/IS413-Mission2/obj/Debug/net8.0/DiceSimulator.csproj.CoreCompileInputs.cache
+/Users/michaelhammer/Desktop/IS Core/IS413-Mission2/obj/Debug/net8.0/DiceSimulator.dll
+/Users/michaelhammer/Desktop/IS Core/IS413-Mission2/obj/Debug/net8.0/refint/DiceSimulator.dll
+/Users/michaelhammer/Desktop/IS Core/IS413-Mission2/obj/Debug/net8.0/DiceSimulator.pdb
+/Users/michaelhammer/Desktop/IS Core/IS413-Mission2/obj/Debug/net8.0/DiceSimulator.genruntimeconfig.cache
+/Users/michaelhammer/Desktop/IS Core/IS413-Mission2/obj/Debug/net8.0/ref/DiceSimulator.dll
